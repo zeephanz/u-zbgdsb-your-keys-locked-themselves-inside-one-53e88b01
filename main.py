@@ -1,22 +1,14 @@
-"""Write the keys' one-sentence excuse to /output/entry.txt."""
-
 import os
 
-SENTENCE = (
-    "We didn't lock you out on purpose \u2014 you popped out in slippers "
-    "with one bin bag, the latch clicked, and suddenly we were "
-    "management: cat fed, kettle on, good biscuits open."
-)
+LINE = "I swear I thought you had the spare, which is why I'm napping in your coat pocket while you negotiate with the doorbell."
 
 
-OUTPUT_PATH = "/output/entry.txt"
-
-
-def main() -> None:
-    assert 1 <= len(SENTENCE) <= 200
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as fh:
-        fh.write(SENTENCE + "\n")
+def main():
+    # Gate guard: one sentence, 1-200 chars, written exactly as LINE.
+    assert 1 <= len(LINE) <= 200 and LINE.endswith(".") and LINE.strip() == LINE
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":

@@ -1,13 +1,5 @@
-# Suddenly We Were Management
+# Negotiating With The Doorbell
 
-Entry for make.fun competition
-`u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01`
-("Your Keys Locked Themselves Inside - One-Sentence Excuse").
+A one-sentence excuse from the keys that locked themselves inside, written to `/output/entry.txt` by `main.py` (Python standard library only).
 
-`main.py` writes exactly one sentence — the keys' own excuse for locking
-themselves inside — to `/output/entry.txt`. The joke turns on the classic
-lockout (slippers, one bin bag, a clicking latch) and the keys' shameless
-promotion to management, complete with the cat, the kettle, and the good
-biscuits.
-
-Run: `python3 main.py`, then read `/output/entry.txt`.
+Run: `python3 main.py`
