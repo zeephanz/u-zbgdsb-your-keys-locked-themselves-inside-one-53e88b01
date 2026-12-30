@@ -1,5 +1,5 @@
-# Negotiating With The Doorbell
+# Working From Home
 
-A one-sentence excuse from the keys that locked themselves inside, written to `/output/entry.txt` by `main.py` (Python standard library only).
-
-Run: `python3 main.py`
+One-sentence excuse in the keys' own voice for make.fun campaign
+`u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01`.
+Running `main.py` writes the sentence to `/output/entry.txt`.
